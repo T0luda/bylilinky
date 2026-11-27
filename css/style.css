@@ -57,6 +57,13 @@ h3 {
   margin: 0 0 0.6em;
 }
 
+h1,
+h2,
+h3,
+.znackova-veta {
+  text-wrap: balance;
+}
+
 h1 { font-size: 2rem; }
 h2 { font-size: 1.6rem; }
 h3 { font-size: 1.3rem; }
@@ -153,6 +160,8 @@ a:hover {
   color: var(--zelena);
   text-decoration: none;
   line-height: 1.3;
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .logo:hover {
@@ -194,6 +203,19 @@ a:hover {
 
 .menu a:hover {
   text-decoration: underline;
+}
+
+/* Aktivní položka menu – řízeno třídou na <body>, hlavička zůstává ve všech
+   souborech identická. */
+.stranka-index .menu a[href="index.html"],
+.stranka-o-mne .menu a[href="o-mne.html"],
+.stranka-produkty .menu a[href="produkty.html"],
+.stranka-blog .menu a[href$="blog/index.html"] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--terakota);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 
 .menu .btn {
@@ -285,6 +307,10 @@ a:hover {
 
 .seznam-odrazky li::marker {
   color: var(--terakota);
+}
+
+.upozorneni-produkty {
+  margin-top: 2.5rem;
 }
 
 /* ---------- Fotky (zástupné boxy) ---------- */
@@ -509,6 +535,27 @@ a:hover {
 .paticka__upozorneni {
   max-width: var(--sirka-textu);
   color: var(--text);
+}
+
+/* ---------- Tisk (např. právní stránky, článek) ---------- */
+
+@media print {
+  .skip-link,
+  .menu-tlacitko,
+  .menu,
+  .box-vyzva,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    font-size: 12pt;
+  }
+
+  .sekce {
+    padding: 1rem 0;
+  }
 }
 
 /* ---------- Desktop ---------- */
