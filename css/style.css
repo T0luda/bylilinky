@@ -1,5 +1,5 @@
 /* ==========================================================
-   Unavená máma – cesta zpět k sobě (pracovní název)
+   Bylinky s Janou (pracovní název – verze 2)
    Společný styl pro všechny stránky. Mobile-first, breakpoint 768 px.
    ========================================================== */
 
@@ -313,7 +313,48 @@ a:hover {
   margin-top: 2.5rem;
 }
 
-/* ---------- Fotky (zástupné boxy) ---------- */
+/* ---------- Fotky (skutečné i zástupné boxy) ---------- */
+
+.foto {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--zelena-svetla);
+  object-fit: cover;
+  margin: 0 0 1.5rem;
+}
+
+.foto--portret {
+  aspect-ratio: 3 / 4;
+  object-position: center 20%;
+}
+
+.foto--ctverec {
+  aspect-ratio: 1 / 1;
+  object-position: center 22%;
+}
+
+.foto--clankova {
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.foto--kulata {
+  width: 140px;
+  height: 140px;
+  min-width: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 2px solid var(--zelena-svetla);
+  margin: 0;
+}
+
+.hero__mrizka .foto,
+.dva-sloupce .foto:last-child {
+  margin-bottom: 0;
+}
 
 .foto-placeholder {
   display: flex;
@@ -613,5 +654,291 @@ a:hover {
 
   .formular {
     padding: 2rem;
+  }
+}
+
+/* ---------- Prodejní stránka eBooku (ebook.html) ---------- */
+
+.prodej-lista {
+  background: var(--zelena);
+  color: #fff;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.65rem 1.25rem;
+}
+
+.prodej-lista p {
+  margin: 0;
+}
+
+.prodej-cena {
+  background: var(--krem);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.prodej-cena__castka {
+  font-family: var(--font-nadpis);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--zelena);
+  margin: 0 0 0.25rem;
+}
+
+.prodej-cena__stara {
+  text-decoration: line-through;
+  color: var(--text-jemny);
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin-right: 0.5rem;
+}
+
+.prodej-mikro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-jemny);
+}
+
+.kontrast-box {
+  background: var(--krem);
+  border-left: 4px solid var(--terakota);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin: 2.5rem auto 0;
+  max-width: var(--sirka-textu);
+}
+
+.kontrast-box p:last-child {
+  margin-bottom: 0;
+}
+
+.situace-mrizka,
+.prinosy-mrizka {
+  display: grid;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.situace-karta,
+.prinos-karta {
+  background: var(--pozadi);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.5rem;
+}
+
+.prinos-karta {
+  background: var(--krem);
+}
+
+.situace-karta p:last-child,
+.prinos-karta p:last-child {
+  margin-bottom: 0;
+}
+
+.prinos-karta h3 {
+  margin-bottom: 0.45rem;
+}
+
+.kapitoly-seznam {
+  display: grid;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.kapitola-karta {
+  background: var(--krem);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.kapitola-karta h3 {
+  margin-bottom: 0.5rem;
+}
+
+.kapitola-karta p:last-child {
+  margin-bottom: 0;
+}
+
+.prodej-cta-box {
+  background: var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 2.25rem 1.5rem;
+  margin: 2.5rem auto 0;
+  text-align: center;
+  max-width: var(--sirka-textu);
+}
+
+.prodej-cta-box .prodej-mikro {
+  justify-content: center;
+  color: var(--text);
+}
+
+.objednavka-box {
+  background: var(--krem);
+  border: 2px solid var(--zelena);
+  border-radius: var(--radius);
+  padding: 1.75rem 1.5rem;
+  margin: 2rem auto 0;
+  max-width: var(--sirka-textu);
+}
+
+.objednavka-polozka {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--zelena-svetla);
+}
+
+.objednavka-polozka__cena {
+  font-weight: 600;
+  color: var(--zelena);
+  white-space: nowrap;
+}
+
+.order-bump {
+  background: var(--pozadi);
+  border: 2px dashed var(--terakota);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.35rem;
+  margin: 1.5rem 0;
+}
+
+.order-bump__hlavicka {
+  font-weight: 600;
+  color: var(--terakota);
+  margin-bottom: 0.5rem;
+}
+
+.order-bump p:last-child {
+  margin-bottom: 0;
+}
+
+.objednavka-box .btn {
+  width: 100%;
+  font-size: 1.05rem;
+  padding: 16px 28px;
+}
+
+.pro-koho-mrizka {
+  display: grid;
+  gap: 1.5rem;
+  margin: 2rem 0 0;
+}
+
+.pro-koho-karta {
+  background: var(--krem);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.pro-koho-karta--ne {
+  background: var(--pozadi);
+  border-color: var(--text-jemny);
+}
+
+.pro-koho-seznam {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pro-koho-seznam li {
+  padding-left: 1.6rem;
+  position: relative;
+  margin-bottom: 0.7rem;
+}
+
+.pro-koho-seznam li::before {
+  position: absolute;
+  left: 0;
+  font-weight: 600;
+}
+
+.pro-koho-seznam--ano li::before {
+  content: "✓";
+  color: var(--zelena);
+}
+
+.pro-koho-seznam--ne li::before {
+  content: "✕";
+  color: var(--terakota);
+}
+
+.dopis-box {
+  background: var(--krem);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+}
+
+.dopis-podpis {
+  font-family: var(--font-nadpis);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--zelena);
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+}
+
+.faq-seznam {
+  display: grid;
+  gap: 0.85rem;
+  margin: 2rem 0 0;
+}
+
+.faq-polozka {
+  background: var(--krem);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 1rem 1.35rem;
+}
+
+.faq-polozka summary {
+  font-family: var(--font-nadpis);
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: var(--zelena);
+  cursor: pointer;
+}
+
+.faq-polozka[open] summary {
+  margin-bottom: 0.75rem;
+}
+
+.faq-polozka p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .situace-mrizka,
+  .prinosy-mrizka,
+  .pro-koho-mrizka {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .objednavka-box {
+    padding: 2.25rem;
+  }
+
+  .dopis-box {
+    padding: 2.75rem;
   }
 }

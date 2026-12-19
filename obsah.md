@@ -1,39 +1,40 @@
-# Obsah webu – texty k převzetí
+# Obsah webu (verze 2 – Bylinky s Janou)
 
-Texty přebírej doslova. `[DOPLNIT]` = chybí, nevymýšlej. HTML komentáře `<!-- -->` přenes do kódu taky jako komentáře.
+Pracovní název značky: **Bylinky s Janou**
+Texty vycházejí z podkladů ve složce `../materialy/`. `[DOPLNIT]` = údaj k doplnění, nevymýšlet.
 
 ---
 
 ## Úvod (index.html)
 
 ### Hero
-- Nadpis H1: Víš, že takhle to dál nejde – ale nevíš, kde začít?
-- Podnadpis: Jsem Jana, máma tří synů. Pomáhám unaveným mámám najít cestu zpět k sobě – přes přírodu, bylinky, pohyb a laskavější pohled na sebe samou.
-- Tlačítko: Chci 3 rituály zdarma → zdarma.html
-- FOTO: Jana s hrnkem čaje u okna s výhledem do zahrady
+- Nadpis H1: Bylinky a malé rituály pro klidnější den
+- Podnadpis: Jsem Jana, máma tří synů. Ukazuji, jak si obyčejné bylinky pustit do běžného dne – přes voňavý šálek čaje, pět minut ticha a jednoduché rituály, které zvládneš i bez spousty času.
+- Tlačítko: Chci 3 bylinkové rituály zdarma → zdarma.html
+- FOTO: Jana u stolu s čerstvými bylinkami a hrnkem čaje
 
-### Sekce „Poznáváš se?"
-- Nadpis H2: Poznáváš se?
+### Sekce „Bylinky, se kterými pracuji“
+- Nadpis H2: Bylinky jednoduše a pro každý den
 - Seznam:
-  - Večer padáš únavou, ale v hlavě ti pořád běží seznam toho, co jsi nestihla.
-  - Křičíš na děti, které miluješ ze všeho nejvíc – a pak tě to mrzí celou noc.
-  - Na sebe nemáš ani deset minut denně.
-  - Říkáš ano, i když celé tělo křičí ne.
-- Text pod seznamem: Nejsi v tom sama. A není to tvoje selhání.
+  - Meduňka lékařská – jemně voní po citronu a tradičně se používá při mírném stresu a pro klidnější večery.
+  - Lipový květ – vůně červnového večera v hrnku, tradičně používaný při mírném duševním napětí i odpolední pauze.
+  - Levandule a heřmánek – osvědčené bylinky pro večerní čajové směsi i chvíle po náročném dni.
+  - Bezpečná příprava a kombinace – jak bylinky správně louhovat, střídat a kdy je raději vynechat.
+- Text pod seznamem: Bylinky pro mě nejsou zázračný lék. Jsou to spojenkyně, které připomínají, že se smíš zastavit, a dávají malým pauzám vůni a chuť.
 
-### Sekce „Můj příběh" (krátká upoutávka)
-- Nadpis H2: Byla jsem na tom stejně
-- Text: Ještě před pár lety jsem v noci plakala do polštáře a říkala si: co je to za mámu? Cestu ven jsem musela najít sama – kousek po kousku, přes procházky v lese, bylinkový čaj jako malý rituál jen pro mě a laskavější pohled na sebe.
+### Sekce „Můj příběh“ (krátká upoutávka)
+- Nadpis H2: Jak mě bylinky dovedly zpět k sobě
+- Text: K bylinkám jsem se nedostala z učebnic, ale ze života. Když jsem jako pracující máma tří synů jela dlouho nadoraz, právě hrnek bylinkového čaje u okna, procházky v lese a pár minut ráno jen pro sebe se staly mou každodenní kotvou. Dnes sdílím bylinky, čajové rituály i svůj příběh dál.
 - Odkaz (textový, ne tlačítko): Přečti si celý můj příběh → o-mne.html
-- FOTO: Jana na procházce v lese
+- FOTO: Jana v zahradě mezi bylinkami
 
 ### Sekce PDF zdarma
-- Nadpis H2: Tvůj první malý krok zpět k sobě
-- Text: Stáhni si zdarma 3 bylinkové rituály pro unavené maminky. Tři jednoduché rituály, které zvládneš i v nejnáročnějším dni – bez nároku na celou hodinu a bez tlaku.
-- Tlačítko: Chci 3 rituály zdarma → zdarma.html
+- Nadpis H2: Začni jedním hrnkem bylinkového čaje
+- Text: Stáhni si zdarma 3 bylinkové rituály pro unavené maminky. Tři jednoduché rituály s bylinkami a jemným pohybem, které zaberou jen 5 až 10 minut a zvládneš je i v plném dni.
+- Tlačítko: Chci 3 bylinkové rituály zdarma → zdarma.html
 
 ### Závěr
-- Značková věta (.znackova-veta): Protože unavená máma neznamená špatná máma.
+- Značková věta (.znackova-veta): Stačí hrnek bylinkového čaje a pár minut jen pro sebe.
 
 ---
 
@@ -42,56 +43,58 @@ Texty přebírej doslova. `[DOPLNIT]` = chybí, nevymýšlej. HTML komentáře `
 - Nadpis H1: O mně
 - FOTO: Jana v zahradě mezi bylinkami
 
-Text (odstavce přesně takto):
+Text:
 
-Ještě před pár lety jsem se každý večer vracela domů z práce a místo úlevy mě čekalo další kolo. Vaření, prádlo, hádající se děti, manžel u televize. A já uprostřed toho všeho – vyčerpaná, sama a s pocitem, že to nezvládám.
+Jmenuji se Jana, jsem máma tří synů a k bylinkám mě nepřivedly učebnice, ale obyčejný život. Dnes je sbírám, pěstuji, míchám do jednoduchých čajových směsí a ukazuji, jak si z jednoho hrnku udělat malou každodenní kotvu.
+
+Ještě před pár lety jsem přitom čaj pila stejně jako většina mám – ve stoje, mezi dvěma úkoly a většinou studený. Každý večer jsem se vracela domů z práce a místo úlevy mě čekalo další kolo. Vaření, prádlo, hádající se děti, manžel u televize. A já uprostřed toho všeho – vyčerpaná, sama a s pocitem, že to nezvládám.
 <!-- TODO: ověřit s Janou, zda chce veřejně uvést zmínku o manželovi -->
 
 Křičela jsem na děti, které jsem milovala ze všeho nejvíc. A v noci jsem plakala do polštáře a říkala si: co je to za mámu?
 
-Nikdo mi neukázal cestu ven. Musela jsem ji najít sama. Kousek po kousku, přes procházky v lese, bylinkový čaj připravovaný jako malý rituál jen pro mě, pozdrav slunci ráno v pyžamu, změnu myšlení a afirmace, které jsem si zpočátku říkala s pochybnostmi – a postupně s přesvědčením.
+Cestu zpět k sobě jsem hledala kousek po kousku. Začalo to procházkami v lese bez telefonu a jedním hrnkem bylinkového čaje denně – vypitým v klidu, v sedě u okna s výhledem do zahrady. Postupně jsem bylinky začala poznávat, pěstovat a sušit. Přidala jsem ráno pár minut pozdravu slunci v pyžamu a učila se mluvit se sebou laskavěji.
 
-FOTO: Jana ráno na jógové podložce
+FOTO: Jana u okna s hrnkem bylinkového čaje a sušenými bylinkami
 
-Dnes jsem jiná žena. Stále máma tří synů, stále pracující, stále nedokonalá. Ale ukotvená. Klidnější. Sama sebou.
+Dnes jsem jiná žena. Stále máma tří synů, stále pracující, stále nedokonalá. Ale ukotvená, klidnější a mnohem víc sama sebou.
 
-Jmenuji se Jana a pomáhám unaveným mámám najít cestu zpět k sobě – přes přírodu, bylinky, pohyb a laskavější pohled na to, co opravdu znamená být dobrou mámou.
+U bylinek mám ráda jednoduchost a upřímnost. Neslibuji zázraky – sdílím tradiční použití bylinek, bezpečnou přípravu čajů a malé rituály, které mi v každodenním shonu skutečně fungují.
 
 Značková věta (.znackova-veta, samostatně): Protože unavená máma neznamená špatná máma.
 
 ### Výzva na konci
-- Text: Chceš začít hned dnes? Mám pro tebe tři jednoduché rituály zdarma.
-- Tlačítko: Chci 3 rituály zdarma → zdarma.html
+- Text: Chceš si bylinkové rituály vyzkoušet hned dnes? Mám pro tebe tři jednoduché rituály zdarma.
+- Tlačítko: Chci 3 bylinkové rituály zdarma → zdarma.html
 
 ---
 
 ## Produkty (produkty.html)
 
-- Nadpis H1: Moje produkty pro tebe
-- Úvodní věta: Vyber si, co ti teď nejvíc pomůže. Pokud nevíš, kde začít, začni rituály zdarma.
+- Nadpis H1: Moje průvodce a eBooky
+- Úvodní věta: Vyber si, co ti teď nejvíc sedne. Pokud chceš nejdřív jen ochutnat, začni třemi bylinkovými rituály zdarma.
 
 ### Produkt 1
 - Název: 3 bylinkové rituály pro unavené maminky
 - Štítek: ZDARMA
-- Text: Tři jednoduché rituály, které zvládneš i v nejnáročnějším dni. Tulsi čaj jako vědomá pauza, večerní vděčnost s meduňkou a ranní probuzení těla pohybem. Tvůj první malý krok zpět k sobě – bez nároku na celou hodinu, bez tlaku.
+- Text: Tři jednoduché rituály na 5 až 10 minut, které zvládneš i v nejnáročnějším dni. Odpolední vědomá pauza s tulsi nebo lipovým květem, večerní vděčnost s meduňkou a ranní probuzení těla pohybem. Včetně bezpečnostního přehledu k bylinkám.
 - Tlačítko: Stáhni zdarma → zdarma.html
 
 ### Produkt 2
 - Název: Unavená máma neznamená špatná máma
 - Typ: eBook
 - Cena: 490 Kč
-- Text: Pokud cítíš, že takhle to dál nejde, ale nevíš, kde začít – tenhle eBook je pro tebe. Sdílím v něm svůj příběh i konkrétní cestu od vyčerpání zpět k sobě. Mindset, bylinky, rituály, hranice. Krok za krokem, bez velkých revolucí.
+- Text: Můj ucelený průvodce, ve kterém propojuji pět mých nejoblíbenějších bylinek (meduňku, lípu, levanduli, heřmánek a tulsi), čajové směsi, malé denní rituály, přírodu, hranice i svůj osobní příběh. Krok za krokem, s plánem na 21 dní a pracovními listy.
 - Tlačítko: Chci eBook → # (TODO platba)
 
 ### Produkt 3
 - Název: Jak říct NE bez výčitek
 - Typ: mini eBook
-- Cena: [DOPLNIT]
-- Text: Pro všechny, které říkají ano i tehdy, když celé tělo křičí ne. Konkrétní věty, které si můžeš vzít za své, a vysvětlení, proč výčitky přicházejí a jak je ustát. Laskavě, bez dramatu.
+- Cena: [DOPLNIT: cena]
+- Text: Aby sis v běžném dni vůbec dokázala uchránit čas na svůj čaj, procházku a odpočinek. Konkrétní laskavé věty pro rodinu, práci i přátele a vysvětlení, proč výčitky přicházejí a jak je ustát bez dramatu.
 - Tlačítko: Chci mini eBook → # (TODO platba)
 
 ### Upozornění pod produkty (menším písmem)
-Jsi těhotná, kojíš nebo užíváš léky? Než začneš bylinky užívat pravidelně, poraď se s lékařem nebo lékárníkem.
+Jsi těhotná, kojíš nebo užíváš léky? Než začneš bylinky užívat pravidelně, poraď se s lékařem nebo lékárníkem. Všechny rituály fungují i bez bylinky.
 
 ---
 
@@ -100,51 +103,45 @@ Jsi těhotná, kojíš nebo užíváš léky? Než začneš bylinky užívat pra
 BEZ menu, BEZ patičky s odkazy. Nahoře jen název značky (bez odkazu). Dole jen malý odkaz na ochranu osobních údajů.
 
 - Nadpis H1: 3 bylinkové rituály pro unavené maminky
-- Podnadpis: Zdarma do tvého e-mailu. Zvládneš je i v nejnáročnějším dni.
+- Podnadpis: Zdarma do tvého e-mailu. Tři jednoduché rituály na 5 až 10 minut, které zvládneš i v plném dni.
 - Co v PDF najdeš (seznam):
-  - Tulsi čaj jako vědomá pauza uprostřed dne
-  - Večerní vděčnost s meduňkou
-  - Ranní probuzení těla pohybem
-- Krátce o Janě (vedle malé fotky): Jsem Jana, máma tří synů. Tyhle rituály mi pomohly, když jsem nevěděla, kde začít.
+  - Odpolední čajová pauza s tulsi nebo lipovým květem
+  - Večerní rituál vděčnosti s meduňkou lékařskou
+  - Ranní probuzení těla jemným pohybem + přehled bezpečného užívání bylinek
+- Krátce o Janě (vedle malé fotky): Jsem Jana, máma tří synů a milovnice bylinek. Tyhle tři malé rituály jsou moje každodenní kotvy.
 - FOTO: Jana s hrnkem bylinkového čaje (menší, kulatý výřez)
 - Formulář:
   - Pole: Tvoje jméno (nepovinné), Tvůj e-mail (povinné)
-  - Checkbox (povinný, nezaškrtnutý): Souhlasím se zasíláním e-mailů s inspirací a nabídkami od Jany. Odhlásit se můžu kdykoli jedním kliknutím. Více v [zásadách ochrany osobních údajů].
+  - Checkbox (povinný, nezaškrtnutý): Souhlasím se zasíláním e-mailů s inspirací o bylinkách, rituálech a nabídkami od Jany. Odhlásit se můžu kdykoli jedním kliknutím. Více v [zásadách ochrany osobních údajů].
   - Tlačítko: Pošli mi rituály
-- Pod formulářem malým písmem: Jsi těhotná nebo kojíš? Než začneš bylinky užívat pravidelně, poraď se s lékařem.
+- Pod formulářem malým písmem: Jsi těhotná nebo kojíš? Než začneš bylinky užívat pravidelně, poraď se s lékařem. Rituály fungují i s hrnkem teplé vody s jablkem nebo citronem.
 
 ---
 
 ## Děkuji (dekuji.html)
 
-- Nadpis H1: Hotovo! Rituály ti právě letí do e-mailu.
+- Nadpis H1: Hotovo! Bylinkové rituály ti právě letí do e-mailu.
 - Text: Pokud e-mail do pár minut nedorazí, mrkni do složky Hromadné nebo Spam.
-- Mezititulek H2: Chceš jít ještě o krok dál?
-- Text: V eBooku „Unavená máma neznamená špatná máma" sdílím celý svůj příběh i konkrétní cestu od vyčerpání zpět k sobě – krok za krokem, bez velkých revolucí.
-- Tlačítko: Chci eBook → produkty.html
+- Mezititulek H2: Chceš poznat víc bylinek a rituálů?
+- Text: V eBooku „Unavená máma neznamená špatná máma" sdílím pět svých nejoblíbenějších bylinek, oblíbené čajové směsi, bezpečnou přípravu, celý svůj příběh i plán na 21 dní.
+- Tlačítko: Prohlédnout eBook → produkty.html
 
 ---
 
 ## Blog (blog/index.html)
 
-- Nadpis H1: Blog
-- Úvod: Články o bylinkách, rituálech a laskavějším pohledu na sebe.
-- 3 ukázkové karty článků (VŠECHNY označit štítkem „UKÁZKA – text dodá Jana"):
-  1. Meduňka: bylinka pro klidnější večery
-  2. Proč únava neznamená, že selháváš
-  3. Pozdrav slunci v pyžamu: 10 minut ráno jen pro tebe
-- Každá karta: FOTO placeholder, nadpis, perex [DOPLNIT], odkaz „Číst dál" → clanek-vzor.html
+- Nadpis H1: Blog o bylinkách a rituálech
+- Úvod: Praktické články o bylinkách, přípravě čajů, čajových směsích a malých rituálech pro klidnější den.
+- 3 karty článků:
+  1. Meduňka – bylinka pro klidnější večery (hotový článek z podkladů → `medunka-bylinka-pro-klidnejsi-vecery.html`)
+  2. Lipový květ: vůně léta v hrnku pro odpolední pauzu (`UKÁZKA – text dodá Jana` → `clanek-vzor.html`)
+  3. Jak správně připravit bylinkový čaj a 3 jednoduché směsi (`UKÁZKA – text dodá Jana` → `clanek-vzor.html`)
+
+## Hotový článek (blog/medunka-bylinka-pro-klidnejsi-vecery.html)
+- Převzato doslova z `../materialy/Marketingový obsah – e-maily, blog, příspěvky.pdf` (Článek 1).
 
 ## Šablona článku (blog/clanek-vzor.html)
-
-- Nadpis H1: [DOPLNIT název článku]
-- Datum, autor: Jana
-- FOTO: úvodní fotka článku
-- Tělo: 3 odstavce [DOPLNIT], jeden mezititulek H2, jeden seznam – ať je vidět styl
-- Box na konci článku (zelený podklad):
-  - Nadpis: Tvůj první malý krok zpět k sobě
-  - Text: Stáhni si zdarma 3 bylinkové rituály pro unavené maminky.
-  - Tlačítko: Chci 3 rituály zdarma → ../zdarma.html
+- Stejná šablona jako ve verzi 1, s CTA boxem na konci článku → `../zdarma.html`.
 
 ---
 
@@ -157,4 +154,4 @@ BEZ menu, BEZ patičky s odkazy. Nahoře jen název značky (bez odkazu). Dole j
 
 ## Patička (všude kromě zdarma.html)
 
-Obsah webu je inspirací pro každodenní život a nenahrazuje odbornou lékařskou ani psychologickou péči. Pokud cítíš, že je to víc než únava, nestyď se říct si o odbornou pomoc.
+Obsah webu je inspirací pro každodenní život a nenahrazuje odbornou lékařskou ani psychologickou péči. Před pravidelným užíváním bylinek – zejména v těhotenství, při kojení nebo při užívání léků – se poraď s lékařem nebo lékárníkem.
