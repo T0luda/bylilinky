@@ -699,12 +699,18 @@ a:hover {
 .prodej-mikro {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
+  gap: 0.4rem 1.25rem;
   list-style: none;
   padding: 0;
   margin: 1rem 0 0;
   font-size: 0.9rem;
   color: var(--text-jemny);
+}
+
+.prodej-mikro li:not(:last-child)::after {
+  content: "·";
+  margin-left: 1.25rem;
+  color: var(--zelena);
 }
 
 .kontrast-box {
@@ -814,7 +820,7 @@ a:hover {
 
 .order-bump {
   background: var(--pozadi);
-  border: 2px dashed var(--terakota);
+  border-left: 4px solid var(--terakota);
   border-radius: var(--radius);
   padding: 1.25rem 1.35rem;
   margin: 1.5rem 0;
@@ -873,12 +879,12 @@ a:hover {
 }
 
 .pro-koho-seznam--ano li::before {
-  content: "✓";
+  content: "–";
   color: var(--zelena);
 }
 
 .pro-koho-seznam--ne li::before {
-  content: "✕";
+  content: "–";
   color: var(--terakota);
 }
 
