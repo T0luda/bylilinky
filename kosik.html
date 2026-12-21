@@ -25,10 +25,10 @@
 <body class="stranka-produkty stranka-kosik">
   <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
 
-  <div class="fomo-lista" role="status" aria-live="off">
+  <div id="fomo-lista" class="fomo-lista" role="status" aria-live="off" hidden>
     <div class="obal fomo-lista__obal">
-      <p class="fomo-lista__text">Zvýhodněný balíček s mini eBookem „Jak říct NE“ za 190 Kč (místo 290 Kč) platí do <strong class="fomo-hodina">18:00</strong></p>
-      <span class="fomo-cas" aria-label="Zbývající čas">02 : 52 : 15</span>
+      <p class="fomo-lista__text">Zvýhodněný balíček s mini eBookem „Jak říct NE“ za 190 Kč (místo 290 Kč) platí do <strong class="fomo-hodina">19:30</strong></p>
+      <span class="fomo-cas" aria-label="Zbývající čas">02 : 47 : 15</span>
     </div>
   </div>
 
@@ -151,6 +151,20 @@
       </div>
     </section>
   </main>
+
+  <!-- Jednorázová nabídka v košíku (zobrazí se každému návštěvníkovi jen jednou) -->
+  <div id="nabidka-modal" class="modal-pozadi" role="dialog" aria-modal="true" aria-labelledby="modal-nadpis" hidden>
+    <div class="modal-okno">
+      <span class="stitek">Jednorázová nabídka k tvé objednávce</span>
+      <h2 id="modal-nadpis">Chceš k eBooku přidat i „Jak říct NE bez výčitek“ za 190 Kč?</h2>
+      <p id="modal-text">Běžně stojí 290 Kč. Najdeš v něm konkrétní laskavé věty bez omluv, díky kterým si na svůj čaj, procházku i odpočinek dokážeš v týdnu opravdu udělat prostor.</p>
+      <p class="modal-cas-radek">Nabídka platí jen teď do <strong class="fomo-hodina">19:30</strong> · zbývá <span class="fomo-cas fomo-cas--tmavy">02 : 47 : 15</span></p>
+      <div class="modal-tlacitka">
+        <button id="modal-ano" class="btn" type="button">Ano, chci to přidat za 190 Kč</button>
+        <button id="modal-ne" class="btn btn--tichy" type="button">Odmítám nabídku</button>
+      </div>
+    </div>
+  </div>
 
   <footer class="paticka">
     <div class="obal">
