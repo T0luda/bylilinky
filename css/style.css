@@ -948,3 +948,351 @@ a:hover {
     padding: 2.75rem;
   }
 }
+
+/* ---------- Sticky FOMO časomíra (ebook.html, kosik.html) ---------- */
+
+.fomo-lista {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: var(--zelena);
+  color: #fff;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.fomo-lista__obal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+  text-align: center;
+}
+
+.fomo-lista__text {
+  margin: 0;
+}
+
+.fomo-lista__vpravo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fomo-cas {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  padding: 3px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.fomo-odkaz {
+  display: inline-block;
+  background: var(--terakota);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  padding: 4px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.fomo-odkaz:hover {
+  background: var(--terakota-hover);
+  color: #fff;
+}
+
+/* ---------- Potvrzení po testovacím stažení ---------- */
+
+.stazeno-banner {
+  background: var(--zelena-svetla);
+  border-bottom: 1px solid var(--zelena);
+}
+
+.stazeno-banner__obal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.stazeno-banner p {
+  margin: 0;
+}
+
+.stazeno-banner__odkaz {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ---------- Společný košík (kosik.html) ---------- */
+
+.kosik-hlavicka {
+  margin-bottom: 2rem;
+}
+
+.kosik-mrizka {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.kosik-hlavni {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.kosik-blok {
+  background: var(--krem);
+  border: 1px solid var(--zelena-svetla);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.kosik-blok h2 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.kosik-seznam {
+  display: grid;
+  gap: 1rem;
+}
+
+.kosik-polozka {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--zelena-svetla);
+}
+
+.kosik-polozka:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.kosik-polozka--bonus {
+  background: var(--pozadi);
+  padding: 1rem 1.15rem;
+  border-radius: 8px;
+  border-bottom: 0;
+}
+
+.kosik-polozka__info {
+  flex: 1 1 240px;
+}
+
+.kosik-polozka__info h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+.kosik-polozka__info p:last-child {
+  margin-bottom: 0;
+}
+
+.kosik-polozka__typ {
+  font-size: 0.85rem;
+  color: var(--text-jemny);
+  margin-bottom: 0.2rem;
+}
+
+.kosik-polozka__akce {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.kosik-polozka__cena {
+  font-weight: 700;
+  color: var(--zelena);
+  white-space: nowrap;
+}
+
+.odkaz-tlacitko {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--text-jemny);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.odkaz-tlacitko:hover {
+  color: var(--terakota);
+}
+
+.upsell-karta {
+  background: var(--pozadi);
+  border-left: 4px solid var(--terakota);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.upsell-karta--hotovo {
+  border-left-color: var(--zelena);
+  background: var(--zelena-svetla);
+}
+
+.upsell-karta h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+
+.upsell-karta p:last-child {
+  margin-bottom: 0;
+}
+
+.btn--jemne {
+  background: transparent;
+  color: var(--terakota);
+  border: 2px solid var(--terakota);
+  padding: 10px 22px;
+}
+
+.btn--jemne:hover {
+  background: var(--terakota);
+  color: #fff;
+}
+
+.formular-radky label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.formular-radky input[type="text"],
+.formular-radky input[type="email"] {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--text-jemny);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.formular-dva {
+  display: grid;
+  gap: 1rem;
+}
+
+.platba-moznosti {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.platba-moznost {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1px solid var(--zelena-svetla);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+}
+
+.platba-moznost input {
+  margin-top: 0.35rem;
+  accent-color: var(--zelena);
+}
+
+.platba-moznost span {
+  display: block;
+}
+
+.kosik-souhrn__box {
+  background: var(--krem);
+  border: 2px solid var(--zelena);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.kosik-souhrn__box h2 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.souhrn-seznam {
+  display: grid;
+  gap: 0.65rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--zelena-svetla);
+}
+
+.souhrn-radek {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+
+.souhrn-radek--sleva {
+  padding-top: 0.75rem;
+  color: var(--terakota);
+}
+
+.souhrn-celkem {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 1rem;
+  font-family: var(--font-nadpis);
+  font-size: 1.35rem;
+  color: var(--zelena);
+}
+
+.kosik-souhrn__box .btn {
+  width: 100%;
+}
+
+.kosik-zprava {
+  margin: 1rem 0 0;
+  padding: 0.85rem 1rem;
+  background: var(--zelena-svetla);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .fomo-lista__obal {
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .formular-dva {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .kosik-mrizka {
+    grid-template-columns: 1.45fr 1fr;
+  }
+
+  .kosik-souhrn__box {
+    position: sticky;
+    top: 4.25rem;
+    padding: 1.75rem;
+  }
+}

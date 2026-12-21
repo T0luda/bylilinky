@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.className += ' js';</script>
+  <title>Košík a objednávka | Bylinky s Janou</title>
+  <meta name="description" content="Objednávka eBooku Unavená máma neznamená špatná máma a mini eBooku Jak říct NE bez výčitek od Jany Priessnitz.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Bylinky s Janou">
+  <meta property="og:title" content="Košík a objednávka | Bylinky s Janou">
+  <meta property="og:description" content="Objednávka eBooku od Jany Priessnitz.">
+  <meta property="og:image" content="img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F4EDE4">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=lora:400,500,600|nunito-sans:400,600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/prodej.js" defer></script>
+</head>
+<body class="stranka-produkty stranka-kosik">
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+  <div class="fomo-lista" role="status" aria-live="off">
+    <div class="obal fomo-lista__obal">
+      <p class="fomo-lista__text">Zvýhodněný balíček s mini eBookem „Jak říct NE“ za 190 Kč (místo 290 Kč) platí do <strong class="fomo-hodina">18:00</strong></p>
+      <span class="fomo-cas" aria-label="Zbývající čas">02 : 52 : 15</span>
+    </div>
+  </div>
+
+  <header class="hlavicka">
+    <div class="obal hlavicka__obal">
+      <a class="logo" href="index.html">Bylinky s Janou</a>
+      <button class="menu-tlacitko" type="button" aria-expanded="false" aria-controls="hlavni-menu">Menu</button>
+      <nav class="menu" id="hlavni-menu" aria-label="Hlavní menu">
+        <ul>
+          <li><a href="index.html">Úvod</a></li>
+          <li><a href="o-mne.html">O mně</a></li>
+          <li><a href="produkty.html">Produkty</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a class="btn" href="zdarma.html">PDF zdarma</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah">
+    <section class="sekce">
+      <div class="obal">
+        <div class="kosik-hlavicka">
+          <p class="male-pismo"><a href="ebook.html">Zpět na popis eBooku</a> · <a href="produkty.html">Všechny produkty</a></p>
+          <h1>Tvůj košík</h1>
+          <p class="podnadpis">Zkontroluj obsah objednávky. Hned po dokončení ti PDF dorazí na e-mail.</p>
+        </div>
+
+        <!-- TODO: po otestování napojit na skutečnou platební bránu FAPI / SimpleShop -->
+        <form id="kosik-formular" class="kosik-mrizka" action="#" method="post" novalidate>
+          <div class="kosik-hlavni">
+            <div class="kosik-blok">
+              <h2>Položky v košíku</h2>
+              <div id="kosik-polozky" class="kosik-seznam">
+                <div class="kosik-polozka">
+                  <div class="kosik-polozka__info">
+                    <p class="kosik-polozka__typ">eBook v PDF · 35 stran</p>
+                    <h3>Unavená máma neznamená špatná máma</h3>
+                    <p class="male-pismo">9 kapitol, 6 bylinek, plán na 21 dní a 7 pracovních listů k vytištění.</p>
+                  </div>
+                  <div class="kosik-polozka__akce">
+                    <span class="kosik-polozka__cena">490 Kč</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="kosik-blok">
+              <h2>Doporučené k objednávce</h2>
+              <div id="kosik-doporuceni"></div>
+            </div>
+
+            <div class="kosik-blok">
+              <h2>Údaje pro doručení PDF</h2>
+              <div class="formular-radky">
+                <div class="formular__pole">
+                  <label for="kosik-email">E-mail pro zaslání PDF</label>
+                  <input type="email" id="kosik-email" name="email" autocomplete="email" placeholder="tvoje@adresa.cz">
+                </div>
+                <div class="formular-dva">
+                  <div class="formular__pole">
+                    <label for="kosik-jmeno">Jméno</label>
+                    <input type="text" id="kosik-jmeno" name="jmeno" autocomplete="given-name">
+                  </div>
+                  <div class="formular__pole">
+                    <label for="kosik-prijmeni">Příjmení</label>
+                    <input type="text" id="kosik-prijmeni" name="prijmeni" autocomplete="family-name">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="kosik-blok">
+              <h2>Způsob platby</h2>
+              <div class="platba-moznosti" role="radiogroup" aria-label="Způsob platby">
+                <label class="platba-moznost">
+                  <input type="radio" name="platba" value="karta" checked>
+                  <span><strong>Platba kartou online</strong><span class="male-pismo">Okamžité doručení PDF na e-mail</span></span>
+                </label>
+                <label class="platba-moznost">
+                  <input type="radio" name="platba" value="qr">
+                  <span><strong>QR platba / okamžitý převod</strong><span class="male-pismo">Naskenování v mobilním bankovnictví</span></span>
+                </label>
+                <label class="platba-moznost">
+                  <input type="radio" name="platba" value="prevod">
+                  <span><strong>Klasický bankovní převod</strong><span class="male-pismo">PDF dorazí po připsání platby</span></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="kosik-souhrn" aria-label="Shrnutí objednávky">
+            <div class="kosik-souhrn__box">
+              <h2>Shrnutí objednávky</h2>
+              <div id="souhrn-polozky" class="souhrn-seznam"></div>
+
+              <div id="souhrn-sleva" class="souhrn-radek souhrn-radek--sleva" hidden>
+                <span>Balíčková úspora</span>
+                <strong>−100 Kč</strong>
+              </div>
+
+              <div class="souhrn-celkem">
+                <span>Celkem k úhradě</span>
+                <strong id="souhrn-celkem">490 Kč</strong>
+              </div>
+
+              <div class="formular__souhlas" style="margin-top: 1.25rem;">
+                <input type="checkbox" id="kosik-podminky" name="podminky" checked>
+                <label for="kosik-podminky">Souhlasím s <a href="obchodni-podminky.html">obchodními podmínkami</a> a <a href="ochrana-osobnich-udaju.html">ochranou osobních údajů</a>.</label>
+              </div>
+
+              <button id="kosik-odeslat" class="btn" type="submit">Objednat za 490 Kč (testovací stažení)</button>
+
+              <p id="kosik-zprava" class="kosik-zprava" role="status" hidden></p>
+
+              <p class="male-pismo" style="margin-top: 1rem; margin-bottom: 0;">Testovací režim: formulář zatím neúčtuje peníze. Po kliknutí se rovnou stáhne finální PDF eBook a vrátí tě zpět na prodejní stránku.</p>
+            </div>
+          </aside>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="paticka">
+    <div class="obal">
+      <p>© 2026 Jana Priessnitz</p>
+      <ul class="paticka__odkazy">
+        <li><a href="ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></li>
+        <li><a href="obchodni-podminky.html">Obchodní podmínky</a></li>
+      </ul>
+      <p class="paticka__upozorneni">Obsah webu je inspirací pro každodenní život a nenahrazuje odbornou lékařskou ani psychologickou péči. Před pravidelným užíváním bylinek – zejména v těhotenství, při kojení nebo při užívání léků – se poraď s lékařem nebo lékárníkem.</p>
+    </div>
+  </footer>
+</body>
+</html>

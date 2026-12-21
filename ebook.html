@@ -20,11 +20,18 @@
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=lora:400,500,600|nunito-sans:400,600&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <script src="js/prodej.js" defer></script>
 </head>
 <body class="stranka-produkty stranka-ebook">
   <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
-  <div class="prodej-lista">
-    <p>eBook v PDF (35 stran) + 7 pracovních listů k vytištění · K objednávce lze přihodit mini eBook „Jak říct NE bez výčitek“</p>
+  <div class="fomo-lista" role="status" aria-live="off">
+    <div class="obal fomo-lista__obal">
+      <p class="fomo-lista__text">Zvýhodněný balíček eBook + „Jak říct NE“ za 190 Kč platí do <strong class="fomo-hodina">18:00</strong></p>
+      <div class="fomo-lista__vpravo">
+        <span class="fomo-cas" aria-label="Zbývající čas">02 : 52 : 15</span>
+        <a class="fomo-odkaz" href="kosik.html?produkt=ebook">Do košíku</a>
+      </div>
+    </div>
   </div>
   <header class="hlavicka">
     <div class="obal hlavicka__obal">
@@ -43,6 +50,13 @@
   </header>
 
   <main id="obsah">
+    <div id="stazeno-oznameni" class="stazeno-banner" role="status" hidden>
+      <div class="obal stazeno-banner__obal">
+        <p><strong>Testovací objednávka proběhla.</strong> eBook se začal stahovat do tvého zařízení.</p>
+        <a class="stazeno-banner__odkaz" href="soubory/unavena-mama-neznamena-spatna-mama.pdf" download="Unavena-mama-neznamena-spatna-mama.pdf">Stáhnout PDF znovu</a>
+      </div>
+    </div>
+
     <section class="hero">
       <div class="obal">
         <div class="hero__mrizka">
@@ -57,7 +71,7 @@
               <p class="male-pismo">Součástí je bonusové PDF „3 bylinkové rituály pro unavené maminky“. V objednávce si můžeš za zvýhodněnou cenu přidat i mini eBook „Jak říct NE bez výčitek“.</p>
             </div>
 
-            <a class="btn" href="#objednavka">Objednat eBook za 490 Kč</a>
+            <a class="btn" href="kosik.html?produkt=ebook">Objednat eBook za 490 Kč</a>
             <ul class="prodej-mikro">
               <li>35 stran v PDF do e-mailu</li>
               <li>Jednorázová platba</li>
@@ -145,7 +159,7 @@
         <div class="prodej-cta-box">
           <h3>eBook „Unavená máma neznamená špatná máma“</h3>
           <p><strong>490 Kč</strong> · 35 stran v PDF, 7 pracovních listů a bonus 3 bylinkové rituály</p>
-          <a class="btn" href="#objednavka">Objednat eBook</a>
+          <a class="btn" href="kosik.html?produkt=ebook">Přejít do košíku</a>
         </div>
       </div>
     </section>
@@ -251,13 +265,12 @@
           </div>
 
           <div class="order-bump">
-            <p class="order-bump__hlavicka">Zvýhodněná možnost k objednávce</p>
-            <p><strong>Přidej si mini eBook „Jak říct NE bez výčitek“</strong> za <strong>[DOPLNIT: akční cena, např. 190 Kč]</strong> (běžně [DOPLNIT: běžná cena]).</p>
+            <p class="order-bump__hlavicka">Zvýhodněná možnost v košíku (do <span class="fomo-hodina">18:00</span>)</p>
+            <p><strong>Přidej si mini eBook „Jak říct NE bez výčitek“</strong> za <strong>190 Kč</strong> (běžně 290 Kč).</p>
             <p class="male-pismo">Konkrétní věty bez omluv, díky kterým si na svůj čaj, procházku i odpočinek dokážeš v běžném týdnu opravdu uchránit čas.</p>
           </div>
 
-          <!-- TODO: vložit prodejní formulář FAPI / SimpleShop (včetně order bumpu na mini eBook Jak říct NE bez výčitek) -->
-          <a class="btn" href="#">Objednat eBook za 490 Kč</a>
+          <a class="btn" href="kosik.html?produkt=ebook">Objednat eBook za 490 Kč</a>
 
           <p class="male-pismo na-stred" style="margin-top: 1rem; margin-bottom: 0;">Jednorázová platba kartou, převodem nebo QR kódem. Žádné předplatné ani skryté poplatky.</p>
         </div>
@@ -308,7 +321,7 @@
         </div>
 
         <div class="na-stred" style="margin-top: 2rem;">
-          <a class="btn" href="#objednavka">Objednat eBook za 490 Kč</a>
+          <a class="btn" href="kosik.html?produkt=ebook">Objednat eBook za 490 Kč</a>
         </div>
       </div>
     </section>
@@ -350,7 +363,7 @@
 
           <details class="faq-polozka">
             <summary>Mám další otázku, kam můžu napsat?</summary>
-            <p>Napiš mi na [DOPLNIT: e-mail], ráda ti odpovím.</p>
+            <p>Napiš mi na <a href="mailto:priessnitzjana@seznam.cz">priessnitzjana@seznam.cz</a>, ráda ti odpovím.</p>
           </details>
         </div>
       </div>
